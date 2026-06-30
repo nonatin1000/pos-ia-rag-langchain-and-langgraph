@@ -1,0 +1,16 @@
+# Secrets e ambiente local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# LangGraph / LangSmith local
+.langgraph_api/
+
+# Índice vetorial (gerado localmente)
+langchain/chroma_db/

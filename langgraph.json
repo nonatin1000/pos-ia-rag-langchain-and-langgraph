@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "mock_graph": "./langchain/mock_graph.py:graph",
+    "rag_graph": "./langchain/rag_graph.py:graph"
+  },
+  "env": ".env"
+}
