@@ -99,7 +99,7 @@ def get_llm():
     """Retorna o modelo de chat configurado no OpenRouter."""
     return ChatOpenRouter(
         model=os.getenv("OPENROUTER_MODEL", "openai/gpt-4o-mini"),
-        temperature=0,
+        temperature=0.2,
         max_tokens=800,
         api_key=os.environ["OPENROUTER_API_KEY"],
     )
